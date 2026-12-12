@@ -25,3 +25,16 @@ jobs:
         echo "iniciando login" 
         echo "$DOCKER_PASSWORD" | docker login -u $DOCKER_USER --password-stdin
         echo "fin del login"
+    - name: Build Docker Image
+      run: |
+          docker build -t pablo0409/docker-graphql .
+    - name: Push Docker Image
+      run: |
+          docker push pablo0409/docker-graphql .
+
+
+
+
+          
+          
+    
