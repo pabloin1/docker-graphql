@@ -30,7 +30,7 @@ jobs:
           docker build -t pablo0409/docker-graphql .
     - name: Push Docker Image
       run: |
-          docker push pablo0409/docker-graphql .
+          docker push pablo0409/docker-graphql
 
 
 
